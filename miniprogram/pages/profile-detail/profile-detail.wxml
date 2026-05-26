@@ -1,0 +1,78 @@
+<view class="page detail-page">
+  <view wx:if="{{isAccount}}" class="account-panel card">
+    <button class="account-avatar-btn" open-type="chooseAvatar" bindchooseavatar="onChooseAvatar">
+      <image wx:if="{{userInfo.avatarUrl}}" class="account-avatar" src="{{userInfo.avatarUrl}}" mode="aspectFill"></image>
+      <view wx:else class="account-avatar placeholder">头像</view>
+    </button>
+
+    <view class="form-row">
+      <text class="form-label">昵称</text>
+      <input class="form-input" type="nickname" value="{{nicknameInput}}" bindinput="onNicknameInput" placeholder="请输入昵称" />
+    </view>
+
+    <view class="form-row">
+      <text class="form-label">手机号</text>
+      <input class="form-input" type="number" value="{{phoneInput}}" bindinput="onPhoneInput" placeholder="请输入绑定手机号" maxlength="11" />
+    </view>
+
+    <button class="primary-btn action-btn" bindtap="saveAccount">保存资料</button>
+    <button class="ghost-btn action-btn" bindtap="clearPhone">更换/解绑手机号</button>
+    <button class="logout-btn" bindtap="logout">退出登录</button>
+  </view>
+
+  <view wx:elif="{{isList}}" class="list-panel">
+    <view wx:if="{{isEmpty}}" class="empty-card card">
+      <text class="empty-title">暂无{{title}}</text>
+      <text class="empty-desc">使用导览、收藏或反馈功能后，相关记录会显示在这里。</text>
+      <button wx:if="{{showCustomerService}}" class="primary-btn empty-btn" open-type="contact">联系人工客服</button>
+      <button wx:if="{{showAddFavorite}}" class="primary-btn empty-btn" bindtap="addDemoFavorite">收藏樱花大道</button>
+      <button wx:elif="{{!showCustomerService}}" class="ghost-btn empty-btn" bindtap="goMap">去地图看看</button>
+    </view>
+
+    <view wx:else class="record-list">
+      <button wx:if="{{showCustomerService}}" class="primary-btn service-btn" open-type="contact">联系人工客服</button>
+      <block wx:for="{{items}}" wx:key="index">
+        <view class="record-item card" data-scene="{{item.sceneId}}" bindtap="openRecord">
+          <image class="record-cover" src="{{item.coverImage}}" mode="aspectFill"></image>
+          <view class="record-copy">
+            <text class="record-title">{{item.title}}</text>
+            <text class="record-desc">{{item.desc}}</text>
+          </view>
+        </view>
+      </block>
+    </view>
+  </view>
+
+  <view wx:elif="{{isFeedback}}" class="feedback-panel">
+    <view class="service-card card">
+      <view class="service-copy">
+        <text class="service-title">需要人工协助？</text>
+        <text class="service-desc">可以直接联系人工客服，也可以先提交文字反馈。</text>
+      </view>
+      <button class="contact-btn" open-type="contact">联系客服</button>
+    </view>
+
+    <block wx:for="{{items}}" wx:key="title">
+      <view class="help-item card feedback-type {{item.activeClass}}" data-title="{{item.title}}" bindtap="selectFeedbackType">
+        <text class="help-title">{{item.title}}</text>
+        <text class="help-desc">{{item.desc}}</text>
+      </view>
+    </block>
+
+    <view wx:if="{{selectedFeedbackType}}" class="feedback-form card">
+      <text class="form-title">{{selectedFeedbackType}}</text>
+      <textarea class="feedback-textarea" value="{{feedbackContent}}" bindinput="onFeedbackInput" placeholder="请描述你遇到的问题或建议" maxlength="300"></textarea>
+      <input class="contact-input" value="{{contactInput}}" bindinput="onContactInput" placeholder="联系方式（选填）" />
+      <button class="primary-btn submit-feedback" bindtap="submitFeedback">提交反馈</button>
+    </view>
+  </view>
+
+  <view wx:elif="{{isHelp}}" class="help-list">
+    <block wx:for="{{items}}" wx:key="title">
+      <view class="help-item card">
+        <text class="help-title">{{item.title}}</text>
+        <text class="help-desc">{{item.desc}}</text>
+      </view>
+    </block>
+  </view>
+</view>

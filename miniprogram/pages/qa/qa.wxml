@@ -1,0 +1,37 @@
+<view class="qa-page">
+  <view class="suggestion-card card">
+    <text class="suggestion-title">常见问题推荐</text>
+    <scroll-view class="suggestions" scroll-x show-scrollbar="{{false}}" enhanced>
+      <block wx:for="{{suggestions}}" wx:key="*this">
+        <button class="suggestion-chip" data-question="{{item}}" bindtap="askSuggestion">{{item}}</button>
+      </block>
+    </scroll-view>
+  </view>
+
+  <scroll-view class="message-list" scroll-y>
+    <block wx:for="{{messages}}" wx:key="index">
+      <view class="time">{{item.time}}</view>
+      <view class="message-row {{item.rowClass}}">
+        <view class="avatar">
+          <image wx:if="{{item.avatarImage}}" class="avatar-img" src="{{item.avatarImage}}" mode="aspectFill"></image>
+          <text wx:else>{{item.avatarText}}</text>
+        </view>
+        <view class="bubble">{{item.content}}</view>
+      </view>
+    </block>
+    <view wx:if="{{loading}}" class="message-row assistant">
+      <view class="avatar">
+        <image class="avatar-img" src="/assets/ai/avatar.png" mode="aspectFill"></image>
+      </view>
+      <view class="bubble">正在结合{{spot.shortName}}资料整理回答...</view>
+    </view>
+  </scroll-view>
+
+  <view class="input-bar">
+    <button class="voice-btn {{voiceBtnClass}}" bindtap="toggleVoiceInput">
+      <image class="voice-icon" src="{{voiceIcon}}" mode="aspectFit"></image>
+    </button>
+    <input class="input" value="{{inputValue}}" bindinput="onInput" placeholder="{{inputPlaceholder}}" confirm-type="send" bindconfirm="send" />
+    <button class="send-btn" bindtap="send">发送</button>
+  </view>
+</view>

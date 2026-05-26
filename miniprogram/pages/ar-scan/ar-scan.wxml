@@ -1,0 +1,15 @@
+<view class="scan-page">
+  <camera class="camera" mode="normal" device-position="back" flash="off">
+    <view class="overlay">
+      <view class="focus-box {{focusClass}}">
+        <text>{{scanStatusText}}</text>
+      </view>
+      <view class="bottom-actions">
+        <button class="photo-btn" bindtap="takePhoto">
+          <image class="photo-icon" src="/assets/icons/camera-shutter.png" mode="aspectFit"></image>
+        </button>
+      </view>
+    </view>
+  </camera>
+  <canvas class="match-canvas" canvas-id="matchCanvas"></canvas>
+</view>

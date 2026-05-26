@@ -1,0 +1,227 @@
+.success-card {
+  display: flex;
+  align-items: center;
+  gap: 22rpx;
+  padding: 26rpx;
+  background: linear-gradient(135deg, #ffffff, #effaf6);
+}
+
+.check {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 74rpx;
+  height: 74rpx;
+  border-radius: 50%;
+  background: #57c878;
+  color: #ffffff;
+  font-size: 42rpx;
+  font-weight: 800;
+}
+
+.success-title {
+  display: block;
+  color: #4bbf70;
+  font-size: 34rpx;
+  font-weight: 800;
+}
+
+.success-desc {
+  display: block;
+  margin-top: 8rpx;
+  color: #6b778a;
+  font-size: 24rpx;
+}
+
+.scene-card {
+  margin-top: 24rpx;
+  overflow: hidden;
+}
+
+.scene-cover {
+  display: block;
+  width: 100%;
+  height: 260rpx;
+  background: #dfefff;
+}
+
+.scene-body {
+  padding: 24rpx;
+}
+
+.scene-name {
+  display: block;
+  font-size: 36rpx;
+  font-weight: 800;
+}
+
+.scene-location {
+  display: block;
+  margin-top: 10rpx;
+  color: #2478ff;
+  font-size: 25rpx;
+}
+
+.scene-summary {
+  display: block;
+  margin-top: 14rpx;
+  color: #667386;
+  font-size: 26rpx;
+  line-height: 1.55;
+}
+
+.ar-stage {
+  position: relative;
+  min-height: 720rpx;
+  margin-top: 24rpx;
+  overflow: hidden;
+  border-radius: 28rpx;
+  background: #d7ead8;
+}
+
+.stage-bg {
+  position: absolute;
+  inset: 0;
+  background:
+    linear-gradient(180deg, rgba(125, 188, 128, 0.24), rgba(43, 104, 70, 0.22)),
+    linear-gradient(135deg, #cdeccf 0%, #eef4fa 42%, #8dbd86 100%);
+}
+
+.digital-human-img {
+  position: absolute;
+  left: 34rpx;
+  bottom: 46rpx;
+  width: 240rpx;
+  height: 336rpx;
+}
+
+.ar-stage.half .digital-human-img {
+  left: auto;
+  right: -8rpx;
+  bottom: 0;
+  width: 300rpx;
+  height: 360rpx;
+}
+
+.speech {
+  position: absolute;
+  left: 286rpx;
+  right: 24rpx;
+  top: 194rpx;
+  bottom: auto;
+  max-height: 460rpx;
+  padding: 18rpx 20rpx;
+  overflow: hidden;
+}
+
+.speaker {
+  display: block;
+  color: #2478ff;
+  font-size: 22rpx;
+  font-weight: 800;
+}
+
+.speech-text {
+  display: block;
+  margin-top: 10rpx;
+  color: #455166;
+  font-size: 22rpx;
+  line-height: 1.5;
+}
+
+.egg-card {
+  position: absolute;
+  right: 28rpx;
+  top: 24rpx;
+  width: 300rpx;
+  padding: 16rpx 18rpx;
+}
+
+.egg-title {
+  display: block;
+  font-size: 25rpx;
+  font-weight: 800;
+}
+
+.egg-desc {
+  display: block;
+  margin-top: 8rpx;
+  color: #687488;
+  font-size: 21rpx;
+  line-height: 1.4;
+}
+
+.action-row {
+  display: grid;
+  width: 100%;
+  box-sizing: border-box;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: 16rpx;
+  margin-top: 20rpx;
+}
+
+.action-row button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  min-height: 78rpx;
+  min-width: 0;
+  padding: 0 8rpx;
+  font-size: 28rpx;
+  box-sizing: border-box;
+}
+
+.rescan-link {
+  display: block;
+  margin: 24rpx 0 6rpx;
+  text-align: center;
+  color: #2478ff;
+  font-size: 27rpx;
+  font-weight: 700;
+}
+
+.more {
+  color: #9aa4b4;
+  font-size: 24rpx;
+  font-weight: 400;
+}
+
+.mini-spots {
+  display: flex;
+  flex-direction: column;
+  gap: 18rpx;
+}
+
+.mini-spot {
+  display: flex;
+  gap: 20rpx;
+  padding: 18rpx;
+}
+
+.mini-cover {
+  display: block;
+  width: 190rpx;
+  height: 132rpx;
+  flex: 0 0 190rpx;
+  border-radius: 16rpx;
+}
+
+.mini-copy {
+  flex: 1;
+  min-width: 0;
+}
+
+.mini-name {
+  display: block;
+  font-size: 28rpx;
+  font-weight: 800;
+}
+
+.mini-desc {
+  display: block;
+  margin-top: 10rpx;
+  color: #7b8798;
+  font-size: 24rpx;
+  line-height: 1.4;
+}

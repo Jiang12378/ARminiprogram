@@ -1,0 +1,63 @@
+<view class="profile-page">
+  <view class="profile-hero">
+    <button class="avatar-button" open-type="chooseAvatar" bindchooseavatar="onChooseAvatar">
+      <image wx:if="{{userInfo.avatarUrl}}" class="profile-avatar-img" src="{{userInfo.avatarUrl}}" mode="aspectFill"></image>
+      <view wx:else class="profile-avatar"></view>
+    </button>
+    <view class="profile-copy">
+      <text class="visitor">{{displayName}}</text>
+      <text class="welcome">欢迎使用校园AR数字人导览服务</text>
+    </view>
+  </view>
+
+  <view wx:if="{{!hasUserInfo}}" class="login-card card">
+    <input class="nickname-input" type="nickname" value="{{nicknameInput}}" bindinput="onNicknameInput" placeholder="请输入微信昵称" />
+    <button class="login-btn" bindtap="registerUser">注册并登录</button>
+  </view>
+
+  <view class="profile-section card">
+    <view class="section-title"><text class="label">我的服务</text></view>
+    <view class="icon-grid">
+      <block wx:for="{{services}}" wx:key="name">
+        <view class="profile-item" data-name="{{item.name}}" bindtap="tapItem">
+          <image class="profile-icon-img" src="{{item.icon}}" mode="aspectFit"></image>
+          <text>{{item.name}}</text>
+        </view>
+      </block>
+    </view>
+  </view>
+
+  <view class="profile-section card">
+    <view class="section-title"><text class="label">常用功能</text></view>
+    <view class="icon-grid">
+      <block wx:for="{{common}}" wx:key="name">
+        <view class="profile-item" data-name="{{item.name}}" bindtap="tapItem">
+          <image class="profile-icon-img" src="{{item.icon}}" mode="aspectFit"></image>
+          <text>{{item.name}}</text>
+        </view>
+      </block>
+    </view>
+  </view>
+
+  <view class="profile-section card">
+    <view class="section-title"><text class="label">设置与帮助</text></view>
+    <view class="icon-grid">
+      <block wx:for="{{settings}}" wx:key="name">
+        <view class="profile-item" data-name="{{item.name}}" bindtap="tapItem">
+          <image class="profile-icon-img" src="{{item.icon}}" mode="aspectFit"></image>
+          <text>{{item.name}}</text>
+        </view>
+      </block>
+    </view>
+  </view>
+
+  <view class="daily-card card" bindtap="goTipMap">
+    <image class="daily-cover" src="/assets/spots/cover_yinghua_01.jpg" mode="aspectFill"></image>
+    <view class="daily-copy">
+      <text class="mini-tag">校园导览小贴士</text>
+      <text class="daily-title">今日推荐景点：樱花大道</text>
+      <text class="daily-desc">春日限定的浪漫花道，漫步其间，感受武大独有的诗意与美好。</text>
+    </view>
+    <text class="daily-arrow">›</text>
+  </view>
+</view>

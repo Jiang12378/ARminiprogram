@@ -1,0 +1,111 @@
+.photo-page,
+.camera {
+  width: 100%;
+  height: 100vh;
+  background: #101820;
+}
+
+.photo-overlay {
+  position: relative;
+  width: 100%;
+  height: 100%;
+}
+
+.photo-human {
+  position: absolute;
+  z-index: 2;
+}
+
+.photo-human.full {
+  left: 70rpx;
+  bottom: 150rpx;
+  width: 300rpx;
+  height: 430rpx;
+}
+
+.photo-human.half {
+  right: -10rpx;
+  bottom: 130rpx;
+  width: 360rpx;
+  height: 430rpx;
+}
+
+.speech-bubble {
+  position: absolute;
+  z-index: 3;
+  max-width: 330rpx;
+  padding: 16rpx 20rpx;
+  border-radius: 20rpx;
+  background: rgba(255, 255, 255, 0.66);
+  color: #1f2a3d;
+  font-size: 24rpx;
+  line-height: 1.45;
+  backdrop-filter: blur(12rpx);
+}
+
+.speech-bubble.full {
+  left: 300rpx;
+  bottom: 470rpx;
+}
+
+.speech-bubble.half {
+  right: 270rpx;
+  bottom: 430rpx;
+}
+
+.photo-actions {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 44rpx;
+  z-index: 5;
+  display: flex;
+  justify-content: center;
+}
+
+.shutter {
+  width: 118rpx;
+  height: 118rpx;
+  border: 8rpx solid rgba(255, 255, 255, 0.62);
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.95);
+}
+
+.camera-icon {
+  position: relative;
+  width: 54rpx;
+  height: 42rpx;
+  border: 6rpx solid #2478ff;
+  border-radius: 10rpx;
+}
+
+.camera-icon::before {
+  content: "";
+  position: absolute;
+  left: 13rpx;
+  top: 7rpx;
+  width: 16rpx;
+  height: 16rpx;
+  border: 5rpx solid #2478ff;
+  border-radius: 50%;
+  background: transparent;
+}
+
+.camera-icon::after {
+  content: "";
+  position: absolute;
+  left: 7rpx;
+  top: -14rpx;
+  width: 24rpx;
+  height: 10rpx;
+  border-radius: 8rpx 8rpx 0 0;
+  background: #2478ff;
+}
+
+.photo-canvas {
+  position: fixed;
+  left: -9999rpx;
+  top: -9999rpx;
+  width: 750rpx;
+  height: 1000rpx;
+}

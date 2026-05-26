@@ -1,0 +1,53 @@
+<view class="map-page">
+  <view class="search-row">
+    <view class="search-box">
+      <text class="search-glyph"></text>
+      <text>搜索景点、建筑或路线</text>
+    </view>
+    <button class="route-btn" bindtap="startNav">
+      <image class="small-btn-icon" src="/assets/icons/route.png" mode="aspectFit"></image>
+      <text>路线</text>
+    </button>
+  </view>
+
+  <map class="real-map" latitude="{{latitude}}" longitude="{{longitude}}" scale="{{scale}}" markers="{{markers}}" show-location bindmarkertap="onMarkerTap"></map>
+  <button class="locate-btn" bindtap="locateMe">
+    <image class="locate-icon" src="/assets/icons/locate.png" mode="aspectFit"></image>
+    <text>定位</text>
+  </button>
+
+  <view class="map-sheet">
+    <view class="recommend-card card">
+      <view class="section-title">
+        <text class="label">推荐景点</text>
+        <text class="more">查看更多</text>
+      </view>
+      <view class="map-spot">
+        <image class="map-cover" src="{{selected.coverImage}}" mode="aspectFill" style="background: {{selected.coverColor}};"></image>
+        <view class="map-info">
+          <text class="map-name">{{selected.shortName}}</text>
+          <view class="tag-row">
+            <text wx:for="{{selected.tags}}" wx:key="*this" class="mini-tag">{{item}}</text>
+          </view>
+          <text class="map-desc">{{selected.summary}}</text>
+          <text class="detail-link" bindtap="viewDetail">查看详情</text>
+        </view>
+      </view>
+    </view>
+
+    <view class="nav-card card">
+      <view class="nav-main">
+        <view class="nav-route">
+          <text class="nav-from">{{userLocationText}}</text>
+          <text class="dots">······</text>
+          <text class="nav-to">{{selected.shortName}}</text>
+        </view>
+        <view class="nav-meta">
+          <text>步行约8分钟</text>
+          <text>约600米</text>
+        </view>
+      </view>
+      <button class="nav-btn" bindtap="startNav">开始导航</button>
+    </view>
+  </view>
+</view>

@@ -1,0 +1,18 @@
+<view class="digital-page">
+  <camera class="camera" mode="normal" device-position="back" flash="off">
+    <view class="digital-overlay">
+      <image class="digital-human {{humanClass}}" src="{{humanImage}}" mode="aspectFit"></image>
+      <view class="answer-bubble">
+        <text class="bubble-title">{{companion.name}} 正在讲解 {{spot.shortName}}</text>
+        <text class="bubble-text">{{answer}}</text>
+      </view>
+      <view class="input-row">
+        <button class="voice-input-btn {{voiceBtnClass}}" bindtouchstart="startVoice" bindtouchend="stopVoice">
+          <image class="voice-input-icon" src="{{voiceIcon}}" mode="aspectFit"></image>
+        </button>
+        <input class="question-input" value="{{inputValue}}" bindinput="onInput" placeholder="{{recordText}}" confirm-type="send" bindconfirm="sendText" />
+        <button class="send-btn" bindtap="sendText">发送</button>
+      </view>
+    </view>
+  </camera>
+</view>

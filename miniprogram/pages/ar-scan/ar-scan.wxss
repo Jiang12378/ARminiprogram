@@ -1,0 +1,71 @@
+.scan-page {
+  height: 100vh;
+  background: #101820;
+}
+
+.camera {
+  width: 100%;
+  height: 100vh;
+}
+
+.overlay {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(180deg, rgba(0, 0, 0, 0.12), rgba(0, 0, 0, 0.22));
+}
+
+.focus-box {
+  position: absolute;
+  left: 50%;
+  top: 30%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 470rpx;
+  height: 330rpx;
+  margin-left: -235rpx;
+  border: 4rpx solid rgba(255, 255, 255, 0.78);
+  border-radius: 30rpx;
+  color: #ffffff;
+  font-size: 30rpx;
+  font-weight: 700;
+  background: rgba(0, 0, 0, 0.12);
+}
+
+.focus-box.scanning {
+  border-color: #67b4ff;
+  background: rgba(36, 120, 255, 0.18);
+}
+
+.bottom-actions {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 58rpx;
+  display: flex;
+  justify-content: center;
+}
+
+.photo-btn {
+  width: 104rpx;
+  height: 104rpx;
+  padding: 0;
+  border-radius: 0;
+  background: transparent;
+  backdrop-filter: none;
+}
+
+.photo-icon {
+  display: block;
+  width: 104rpx;
+  height: 104rpx;
+}
+
+.match-canvas {
+  position: fixed;
+  left: -9999rpx;
+  top: -9999rpx;
+  width: 16px;
+  height: 16px;
+}

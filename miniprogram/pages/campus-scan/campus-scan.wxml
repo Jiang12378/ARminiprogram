@@ -1,0 +1,40 @@
+<view class="campus-scan-page">
+  <view class="camera-card">
+    <camera class="guide-camera" mode="normal" device-position="back" flash="off">
+      <view class="camera-mask">
+        <view class="scan-copy">
+          <text class="scan-title">请将镜头对准校园建筑或图像标识</text>
+          <text class="scan-subtitle">保持光线稳定，尽量正对目标</text>
+        </view>
+        <view class="scan-frame">
+          <view class="corner left-top"></view>
+          <view class="corner right-top"></view>
+          <view class="corner left-bottom"></view>
+          <view class="corner right-bottom"></view>
+        </view>
+        <view class="ready-pill">
+          <text class="ready-dot"></text>
+          <text>{{statusText}}</text>
+        </view>
+      </view>
+    </camera>
+  </view>
+
+  <button class="scan-button {{scanButtonClass}}" bindtap="startRecognize">
+    <image class="scan-btn-icon" src="/assets/icons/scan.png" mode="aspectFit"></image>
+    <text>{{buttonText}}</text>
+  </button>
+
+  <text class="scan-note">识别成功后将进入数字人讲解页面</text>
+
+  <view class="tip-card">
+    <image class="tip-icon" src="/assets/icons/tip.png" mode="aspectFit"></image>
+    <view class="tip-copy">
+      <text class="tip-title">识别小贴士</text>
+      <text class="tip-desc">识别范围内请保持目标清晰，避免强光或遮挡</text>
+    </view>
+    <text class="tip-arrow">›</text>
+  </view>
+
+  <canvas class="match-canvas" canvas-id="campusMatchCanvas"></canvas>
+</view>

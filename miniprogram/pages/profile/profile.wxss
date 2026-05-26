@@ -1,0 +1,208 @@
+.profile-page {
+  min-height: 100vh;
+  padding-bottom: 40rpx;
+  background: #f5f8ff;
+}
+
+.profile-hero {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  align-items: center;
+  gap: 10rpx;
+  height: 300rpx;
+  padding: 38rpx 42rpx 48rpx 34rpx;
+  overflow: hidden;
+  background:
+    radial-gradient(circle at 12% 18%, rgba(255, 255, 255, 0.28), transparent 28%),
+    linear-gradient(135deg, #1688ff 0%, #1768ee 72%, #1259d6 100%);
+  color: #ffffff;
+}
+
+.profile-hero::before {
+  content: "WHU";
+  position: absolute;
+  right: 34rpx;
+  bottom: 18rpx;
+  color: rgba(255, 255, 255, 0.1);
+  font-size: 118rpx;
+  font-weight: 800;
+  z-index: 0;
+}
+
+.profile-hero::after {
+  content: "";
+  position: absolute;
+  right: -28rpx;
+  bottom: -34rpx;
+  width: 360rpx;
+  height: 140rpx;
+  border: 6rpx solid rgba(255, 255, 255, 0.13);
+  border-top-left-radius: 120rpx;
+  border-top-right-radius: 120rpx;
+  border-bottom: 0;
+  z-index: 0;
+}
+
+.profile-avatar {
+  width: 128rpx;
+  height: 128rpx;
+  border: 6rpx solid rgba(255, 255, 255, 0.85);
+  border-radius: 50%;
+  background: linear-gradient(145deg, #d7ebff, #8cbfff);
+}
+
+.avatar-button {
+  position: relative;
+  z-index: 2;
+  width: 140rpx;
+  height: 140rpx;
+  flex: 0 0 140rpx;
+  border-radius: 50%;
+  background: transparent;
+}
+
+.profile-copy {
+  position: relative;
+  z-index: 2;
+  transform: translate(-10rpx, -12rpx);
+}
+
+.profile-avatar-img {
+  display: block;
+  width: 128rpx;
+  height: 128rpx;
+  border: 6rpx solid rgba(255, 255, 255, 0.85);
+  border-radius: 50%;
+}
+
+.visitor {
+  display: block;
+  font-size: 48rpx;
+  font-weight: 800;
+}
+
+.welcome {
+  display: block;
+  margin-top: 14rpx;
+  color: rgba(255, 255, 255, 0.88);
+  font-size: 28rpx;
+}
+
+.login-card {
+  display: flex;
+  gap: 18rpx;
+  align-items: center;
+  margin: -32rpx 28rpx 58rpx;
+  padding: 22rpx;
+}
+
+.nickname-input {
+  flex: 1;
+  height: 72rpx;
+  padding: 0 22rpx;
+  border-radius: 16rpx;
+  background: #f5f8ff;
+  font-size: 26rpx;
+}
+
+.login-btn {
+  width: 180rpx;
+  height: 72rpx;
+  border-radius: 16rpx;
+  background: #2478ff;
+  color: #ffffff;
+  font-size: 26rpx;
+  font-weight: 700;
+}
+
+.profile-section {
+  position: relative;
+  z-index: 4;
+  margin: -52rpx 28rpx 58rpx;
+  padding: 18rpx 18rpx 28rpx;
+  background: #ffffff;
+}
+
+.profile-section + .profile-section {
+  margin-top: 0;
+  z-index: 2;
+}
+
+.icon-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 18rpx;
+}
+
+.profile-item {
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  gap: 14rpx;
+  min-width: 0;
+  color: #2e3646;
+  font-size: 26rpx;
+}
+
+.profile-icon {
+  width: 82rpx;
+  height: 82rpx;
+  border-radius: 24rpx;
+}
+
+.profile-icon-img {
+  width: 82rpx;
+  height: 82rpx;
+}
+
+.profile-icon.blue {
+  background: linear-gradient(135deg, #5fa4ff, #2877ff);
+}
+
+.profile-icon.soft {
+  background: linear-gradient(135deg, #8cc2ff, #5f8fff);
+}
+
+.daily-card {
+  display: flex;
+  align-items: center;
+  gap: 22rpx;
+  margin: 0 28rpx;
+  padding: 24rpx;
+  background: linear-gradient(135deg, #ffffff, #eaf4ff);
+}
+
+.daily-arrow {
+  color: #8aa0c2;
+  font-size: 54rpx;
+}
+
+.daily-cover {
+  display: block;
+  width: 210rpx;
+  height: 150rpx;
+  flex: 0 0 210rpx;
+  border-radius: 16rpx;
+  background: #e8f2ff;
+}
+
+.daily-copy {
+  flex: 1;
+  min-width: 0;
+}
+
+.daily-title {
+  display: block;
+  margin-top: 14rpx;
+  font-size: 29rpx;
+  font-weight: 800;
+}
+
+.daily-desc {
+  display: block;
+  margin-top: 10rpx;
+  color: #687488;
+  font-size: 24rpx;
+  line-height: 1.45;
+}

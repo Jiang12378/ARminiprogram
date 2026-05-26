@@ -1,0 +1,74 @@
+<view class="page home-page">
+  <view class="hero card" bindtap="goCompanion">
+    <view class="hero-copy">
+      <text class="hero-title">选择伴游</text>
+      <text class="hero-subtitle">选择适合你的导览伙伴，开启校园AR互动体验</text>
+      <button class="hero-btn">立即选择</button>
+      <view class="hero-tags">
+        <text>数字人讲解</text>
+        <text>AR导览</text>
+        <text>智能问答</text>
+      </view>
+    </view>
+    <image wx:if="{{companion.fullBodyImage}}" class="hero-mascot-img" src="{{companion.fullBodyImage}}" mode="aspectFit"></image>
+    <view wx:else class="hero-mascot mascot"></view>
+  </view>
+
+  <view class="feature-grid card">
+    <view class="feature-item" bindtap="goArScan">
+      <image class="feature-icon" src="/assets/icons/scan.png" mode="aspectFit"></image>
+      <text class="feature-title">AR扫描</text>
+      <text class="feature-desc">扫描识别地标</text>
+    </view>
+    <view class="feature-item" bindtap="goGuide">
+      <image class="feature-icon" src="/assets/icons/guide.png" mode="aspectFit"></image>
+      <text class="feature-title">校园导览</text>
+      <text class="feature-desc">景点智能讲解</text>
+    </view>
+    <view class="feature-item" bindtap="goQa">
+      <image class="feature-icon" src="/assets/icons/qa.png" mode="aspectFit"></image>
+      <text class="feature-title">智能问答</text>
+      <text class="feature-desc">校园知识问答</text>
+    </view>
+    <view class="feature-item" bindtap="goMap">
+      <image class="feature-icon" src="/assets/icons/nav.png" mode="aspectFit"></image>
+      <text class="feature-title">地图导航</text>
+      <text class="feature-desc">路线规划指引</text>
+    </view>
+  </view>
+
+  <view class="ar-card card">
+    <image class="ar-bg" src="/assets/home/ar-experience-bg.png" mode="aspectFill"></image>
+    <view class="ar-content">
+      <view class="ar-title-row">
+        <view class="ar-title-line"></view>
+        <text class="ar-title">AR互动体验</text>
+      </view>
+      <text class="ar-desc">扫描校园任务，解锁隐藏校史与特色景点。</text>
+      <view class="tag-row ar-tags">
+        <text class="ar-tag">AR任务</text>
+        <text class="ar-tag">趣味互动</text>
+        <text class="ar-tag">党建科普</text>
+      </view>
+    </view>
+  </view>
+
+  <view class="recommend card" bindtap="goMap">
+    <view class="section-title">
+      <text class="label">推荐景点</text>
+      <text class="more">查看更多</text>
+    </view>
+    <view class="spot-row">
+      <image class="spot-cover" src="{{recommend.coverImage}}" mode="aspectFill"></image>
+      <view class="spot-info">
+        <view class="spot-title-row">
+          <text class="spot-title">{{recommend.shortName}}</text>
+          <text class="hot-tag">热门</text>
+          <text class="green-tag">春季推荐</text>
+        </view>
+        <text class="spot-desc">{{recommend.summary}}</text>
+        <text class="spot-location">{{recommend.location}}</text>
+      </view>
+    </view>
+  </view>
+</view>

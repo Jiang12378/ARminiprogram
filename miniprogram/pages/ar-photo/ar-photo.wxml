@@ -1,0 +1,16 @@
+<view class="photo-page">
+  <camera class="camera" mode="normal" device-position="back" flash="off">
+    <view class="photo-overlay">
+      <image class="photo-human {{humanClass}}" src="{{humanImage}}" mode="aspectFit"></image>
+      <view class="speech-bubble {{bubbleClass}}">
+        <text>{{companion.name}} 和你一起打卡 {{spot.shortName}}</text>
+      </view>
+      <view class="photo-actions">
+        <button class="shutter" bindtap="takePhoto">
+          <view class="camera-icon"></view>
+        </button>
+      </view>
+    </view>
+  </camera>
+  <canvas class="photo-canvas" canvas-id="photoCanvas"></canvas>
+</view>

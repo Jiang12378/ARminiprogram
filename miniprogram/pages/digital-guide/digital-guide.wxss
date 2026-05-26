@@ -1,0 +1,117 @@
+.digital-page,
+.camera {
+  width: 100%;
+  height: 100vh;
+  background: #101820;
+}
+
+.digital-overlay {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(180deg, rgba(0, 0, 0, 0.08), rgba(0, 0, 0, 0.22));
+}
+
+.digital-human {
+  position: absolute;
+  z-index: 2;
+}
+
+.digital-human.full {
+  left: 44rpx;
+  bottom: 210rpx;
+  width: 300rpx;
+  height: 430rpx;
+}
+
+.digital-human.half {
+  left: 34rpx;
+  bottom: 128rpx;
+  width: 310rpx;
+  height: 390rpx;
+}
+
+.answer-bubble {
+  position: absolute;
+  left: 276rpx;
+  right: 28rpx;
+  top: 64rpx;
+  z-index: 3;
+  max-height: 430rpx;
+  padding: 22rpx;
+  overflow: hidden;
+  border-radius: 24rpx;
+  background: rgba(255, 255, 255, 0.68);
+  backdrop-filter: blur(14rpx);
+}
+
+.bubble-title {
+  display: block;
+  color: #2478ff;
+  font-size: 24rpx;
+  font-weight: 800;
+}
+
+.bubble-text {
+  display: block;
+  margin-top: 12rpx;
+  color: #1f2a3d;
+  font-size: 25rpx;
+  line-height: 1.5;
+}
+
+.input-row {
+  position: absolute;
+  left: 24rpx;
+  right: 24rpx;
+  bottom: 44rpx;
+  z-index: 5;
+  display: flex;
+  align-items: center;
+  gap: 12rpx;
+  padding: 12rpx;
+  border-radius: 22rpx;
+  background: rgba(255, 255, 255, 0.36);
+  backdrop-filter: blur(14rpx);
+}
+
+.voice-input-btn {
+  width: 64rpx;
+  height: 64rpx;
+  flex: 0 0 64rpx;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.62);
+}
+
+.voice-input-btn.recording {
+  background: rgba(59, 134, 255, 0.34);
+  box-shadow: 0 0 0 8rpx rgba(59, 134, 255, 0.12);
+}
+
+.voice-input-icon {
+  width: 34rpx;
+  height: 34rpx;
+}
+
+.question-input {
+  flex: 1;
+  min-width: 0;
+  height: 64rpx;
+  padding: 0 22rpx;
+  border-radius: 16rpx;
+  background: rgba(255, 255, 255, 0.64);
+  color: #1f2a3d;
+  font-size: 24rpx;
+}
+
+.send-btn {
+  width: 104rpx;
+  height: 64rpx;
+  flex: 0 0 104rpx;
+  border-radius: 16rpx;
+  background: rgba(59, 134, 255, 0.72);
+  color: #2478ff;
+  color: #ffffff;
+  font-size: 24rpx;
+  font-weight: 800;
+}

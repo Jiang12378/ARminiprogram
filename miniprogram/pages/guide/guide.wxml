@@ -1,0 +1,55 @@
+<view class="page guide-page">
+  <view class="success-card card">
+    <view class="check">✓</view>
+    <view>
+      <text class="success-title">识别成功</text>
+      <text class="success-desc">已识别校园景点信息，置信度 {{spot.confidence}}</text>
+    </view>
+  </view>
+
+  <view class="scene-card card">
+    <image class="scene-cover" src="{{spot.coverImage}}" mode="aspectFill" style="background: {{spot.coverColor}};"></image>
+    <view class="scene-body">
+      <text class="scene-name">{{spot.name}}</text>
+      <text class="scene-location">{{spot.location}}</text>
+      <text class="scene-summary">{{spot.summary}}</text>
+    </view>
+  </view>
+
+  <view class="ar-stage {{stageClass}}">
+    <view class="stage-bg"></view>
+    <image class="digital-human-img" src="{{digitalHumanImage}}" mode="aspectFit"></image>
+    <view class="speech card">
+      <text class="speaker">{{companion.name}} 今日导览</text>
+      <text class="speech-text">{{spot.guideText}}</text>
+    </view>
+    <view class="egg-card card">
+      <text class="egg-title">校园彩蛋</text>
+      <text class="egg-desc">移动镜头寻找特色景观，可触发更多讲解。</text>
+    </view>
+  </view>
+
+  <view class="action-row">
+    <button class="ghost-btn" bindtap="takePhoto">互动拍照</button>
+    <button class="ghost-btn" bindtap="favoriteSpot">收藏景点</button>
+    <button class="primary-btn" bindtap="goDigitalGuide">数字人讲解</button>
+    <button class="ghost-btn" bindtap="goQa">智能问答</button>
+  </view>
+  <text class="rescan-link" bindtap="rescan">重新扫描</text>
+
+  <view class="section-title">
+    <text class="label">继续探索</text>
+    <text class="more" bindtap="goMap">查看更多</text>
+  </view>
+  <view class="mini-spots">
+    <block wx:for="{{recommendations}}" wx:key="id">
+      <view class="mini-spot card">
+        <image class="mini-cover" src="{{item.coverImage}}" mode="aspectFill" style="background: {{item.coverColor}};"></image>
+        <view class="mini-copy">
+          <text class="mini-name">{{item.shortName}}</text>
+          <text class="mini-desc">{{item.summary}}</text>
+        </view>
+      </view>
+    </block>
+  </view>
+</view>

@@ -1,0 +1,26 @@
+<view class="page companion-page">
+  <view class="notice">选择适合你的伴游伙伴，开启不同风格的校园AR体验</view>
+
+  <block wx:for="{{companions}}" wx:key="id">
+    <view class="companion-card card {{item.cardClass}}" data-id="{{item.id}}" data-available="{{item.available}}" bindtap="selectCompanion">
+      <view class="avatar-wrap">
+        <image wx:if="{{item.avatarImage}}" class="avatar-img" src="{{item.avatarImage}}" mode="aspectFill"></image>
+        <view wx:elif="{{item.showMascot}}" class="mascot avatar-mascot"></view>
+        <view wx:elif="{{item.showNameAvatar}}" class="human-avatar">{{item.name}}</view>
+      </view>
+      <view class="companion-info">
+        <view class="name-row">
+          <text class="name">{{item.name}}</text>
+          <text class="type">{{item.type}}</text>
+        </view>
+        <text class="intro">{{item.intro}}</text>
+        <view class="meta-row">
+          <text class="fire">推荐度 {{item.recommended}} 次</text>
+          <text wx:if="{{item.unavailable}}" class="soon">暂未开放</text>
+        </view>
+      </view>
+      <button class="choose-btn">{{item.buttonText}}</button>
+    </view>
+  </block>
+
+</view>

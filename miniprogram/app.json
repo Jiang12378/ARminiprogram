@@ -1,0 +1,57 @@
+{
+  "pages": [
+    "pages/home/home",
+    "pages/companion/companion",
+    "pages/campus-scan/campus-scan",
+    "pages/ar-scan/ar-scan",
+    "pages/guide/guide",
+    "pages/ar-photo/ar-photo",
+    "pages/digital-guide/digital-guide",
+    "pages/qa/qa",
+    "pages/map/map",
+    "pages/profile/profile",
+    "pages/profile-detail/profile-detail"
+  ],
+  "window": {
+    "navigationBarTitleText": "校园AR导览",
+    "navigationBarBackgroundColor": "#ffffff",
+    "navigationBarTextStyle": "black",
+    "backgroundColor": "#f5f8ff"
+  },
+  "tabBar": {
+    "color": "#8b95a7",
+    "selectedColor": "#2478ff",
+    "backgroundColor": "#ffffff",
+    "borderStyle": "white",
+    "list": [
+      {
+        "pagePath": "pages/home/home",
+        "text": "首页",
+        "iconPath": "assets/icons/tab-home.png",
+        "selectedIconPath": "assets/icons/tab-home-active.png"
+      },
+      {
+        "pagePath": "pages/map/map",
+        "text": "地图",
+        "iconPath": "assets/icons/tab-map.png",
+        "selectedIconPath": "assets/icons/tab-map-active.png"
+      },
+      {
+        "pagePath": "pages/profile/profile",
+        "text": "我的",
+        "iconPath": "assets/icons/tab-profile.png",
+        "selectedIconPath": "assets/icons/tab-profile-active.png"
+      }
+    ]
+  },
+  "permission": {
+    "scope.userLocation": {
+      "desc": "用于显示当前位置并规划校园景点路线"
+    },
+    "scope.record": {
+      "desc": "用于和数字人进行语音对话"
+    }
+  },
+  "style": "v2",
+  "sitemapLocation": "sitemap.json"
+}
